@@ -28,3 +28,6 @@ monetization/
 
 # Personal Claude Code settings (see CONTRIBUTING.md)
 .claude/settings.local.json
+
+# anchor-memory plugin: auto-saved session snapshot, rewritten at every stop
+.anchor/
