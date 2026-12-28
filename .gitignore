@@ -28,3 +28,6 @@ monetization/
 
 # Personal Claude Code settings (see CONTRIBUTING.md)
 .claude/settings.local.json
+
+# anchor-memory plugin session state (rewritten every turn)
+.anchor/
